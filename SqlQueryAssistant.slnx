@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SqlQueryAssistant.Chat/SqlQueryAssistant.Chat.csproj" Id="39482c22-40c4-4728-a2d0-e8ab5ca11be2" />
+  <Project Path="SqlQueryAssistant.Common/SqlQueryAssistant.Common.csproj" />
+  <Project Path="SqlQueryAssistant.Functions/SqlQueryAssistant.Functions.csproj" />
+</Solution>
